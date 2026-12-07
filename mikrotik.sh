@@ -36,7 +36,7 @@ ARCH=$(getprop ro.product.cpu.abi)
 
 if [ "$ARCH" = "arm64-v8a" ]; then
     echo -e "\033[94m[*] 64-bit ဖုန်းဖြစ်ကြောင်း စစ်ဆေးတွေ့ရှိရသဖြင့် 64-bit version ကို ဒေါင်းလုဒ်ဆွဲနေသည်...\033[0m"
-    curl -LO https://raw.githubusercontent.com/myominhtet114789-byte/Mikrotik/main/mexon_tool_64bit.so
+    curl -LO https://raw.githubusercontent.com/sandar18705-del/Mikrotik/main/mexon_tool_64bit.so
     if [ -f "mexon_tool_64bit.so" ]; then
         mv mexon_tool_64bit.so mexon_tool.so
         echo -e "\033[92m[✔] 64-bit → mexon_tool.so ပြောင်းပြီးပါပြီ\033[0m"
@@ -45,7 +45,7 @@ if [ "$ARCH" = "arm64-v8a" ]; then
     fi
 else
     echo -e "\033[94m[*] 32-bit ဖုန်းဖြစ်ကြောင်း စစ်ဆေးတွေ့ရှိရသဖြင့် 32-bit version ကို ဒေါင်းလုဒ်ဆွဲနေသည်...\033[0m"
-    curl -LO https://raw.githubusercontent.com/myominhtet114789-byte/Mikrotik/main/mexon_tool_32bit.so
+    curl -LO https://raw.githubusercontent.com/sandar18705-del/Mikrotik/main/mexon_tool_32bit.so
     if [ -f "mexon_tool_32bit.so" ]; then
         mv mexon_tool_32bit.so mexon_tool.so
         echo -e "\033[92m[✔] 32-bit → mexon_tool.so ပြောင်းပြီးပါပြီ\033[0m"
@@ -55,11 +55,11 @@ else
 fi
 
 # ─── ၄။ Starter ဖိုင်ကို ဒေါင်းမယ် ───
-curl -LO https://raw.githubusercontent.com/myominhtet114789-byte/Mikrotik/main/mikrotik.py
+curl -LO https://raw.githubusercontent.com/sandar18705-del/Mikrotik/main/mikrotik.py
 
 # ─── ၅။ Verify ───
 echo -e "\n\033[94m[*] ဖိုင်များ စစ်ဆေးနေသည်...\033[0m"
-ls -lh ~/mkmk/
+ls -lh ~/Mikrotik/
 
 if [ -f "$HOME/mkmk/new_mk.so" ]; then
     echo -e "\033[92m[✔] အောင်မြင်စွာ ထည့်သွင်းပြီးပါပြီ!\033[0m"
